@@ -1,0 +1,5 @@
+<svg width="160" height="160" xmlns="http://www.w3.org/2000/svg">
+    <rect width="160" height="160" fill="#1a1a1a"/>
+    <rect x="10" y="10" width="140" height="140" fill="#2d2d2d" stroke="#404040" stroke-width="2"/>
+    <text x="80" y="80" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">Guest</text>
+  </svg>
